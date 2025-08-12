@@ -1,0 +1,8 @@
+What Is CSS?
+CSS is a style sheet language used to control the presentation of HTML documents. 
+It defines how elements like text, images, and layouts appear on screen, paper, or other media.
+
+
+- HTML = Structure
+- CSS = Style
+- JavaScript = Behavior

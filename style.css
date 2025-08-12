@@ -1,0 +1,145 @@
+/* #div1 { */
+
+/* border-style: solid;
+border-width: 10px;
+border-color: brown; */
+/* border: 5px solid red;  */
+/* border-top-style: dashed;
+border-top-color: blue;
+border-top-width: 5px;
+border-left-style: solid; */
+/* border-radius: 10px 20px 30px 40px; /
+/* border-radius: 20px; /
+/* border-bottom-left-radius: 10px; */
+
+/* }
+
+#div2 {
+
+height: 50%;
+
+width: 50%;
+min-width: 300px;
+max-width: 400px;
+min-height: 300px;
+max-height: 400px;
+background-color: aqua;
+
+} */
+/* 
+body{
+
+background-color:
+
+rgb(215, 234, 4);
+height: 1000px;
+
+}  */
+/* 
+.div1 {
+  border: 5px solid red;
+  padding-top: 20px;
+padding-bottom: 30px;
+padding-left: 50px;
+padding-right: 60px; 
+ padding: 10px 20px 30px 40px;
+
+} */
+
+/* #div2 {
+  border: 4px solid blue; */
+  /* margin-top: 10px;
+  margin-bottom: 20px;
+  margin-left: 40px;
+  margin-right: 50px; */
+  /* margin: 10px 20px;
+} */
+
+/* #text {
+  background-color: aqua;
+  border: 3px solid red;
+  width: 700px;
+  height: 500px; */
+  /* text-align: justify;
+  direction: ltr; */
+  /* text-decoration: underline;
+  text-shadow: 2px 10px 1px rgba(230, 128, 10, 0.5);
+  font-size: 20px; */
+  /* font-family: Arial; */
+
+/* }
+
+a {
+  text-decoration: none;
+}
+a :link {
+  color: blue;
+}
+
+a :visited {
+  color: red;
+}
+
+a :hover {
+  color: green;
+}
+
+a :active {
+  color: gold;
+} */
+ body {
+      margin: 0px;
+      padding: 0px;
+      font-family: Arial, Helvetica, sans-serif;
+ }
+
+.navBar {
+    background-color: #090407;
+    padding: 10px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 2px 5px rgb(0, 0, 0, 0.821);
+}
+
+.logo{
+    
+    color: #f0eef1;
+     font-size: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navBar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navBar ul li  {
+  position: relative;
+   
+}
+
+.navBar ul li a:hover {
+    text-decoration: none;
+    color: #f4eeee;
+    padding: 5px 10px;
+    display: block;
+    border-radius: 5px;
+}
+
+.navBar ul li a:hover {
+    background-color: rgba(63, 189, 220, 0.98);
+    color: black;
+
+}
+
+.mydiv3{
+
+float: left;
+margin-left: 10px;
+height: 400px;
+width: 410px;
+
+}
